@@ -2,15 +2,15 @@ apiVersion: v1
 kind: Pod
 metadata:
   name: my-pod
-  namespace: qa
+  namespace: apps
   labels:
     app: my-app
 spec:
   containers:
   - name: my-container
-    image: nginx:latest    #
+    image: liontechacademy/cameroon-deli:v1    #
     ports:
-    - containerPort: 80
+    - containerPort: 6000
     resources:
       requests:
         memory: "64Mi"
