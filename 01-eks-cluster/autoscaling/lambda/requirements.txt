@@ -1,0 +1,4 @@
+# Requirements for the Lambda (if you need external packages)
+# Currently none declared because boto3 is available in the Lambda runtime environment.
+
+# If you add external deps, you can provide a requirements.txt and a packaging step in Terraform or CI.
